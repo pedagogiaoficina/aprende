@@ -1,0 +1,30 @@
+window.OFICINA_LINKS = {
+  "guia": "",
+  "formularios": {
+    "01": "https://docs.google.com/forms/d/e/1FAIpQLScZu4P9dLlrSxkY5OV5v6nFuF1EGHP8m6IyeGpQo-LFpCmV1w/viewform",
+    "02": "https://docs.google.com/forms/d/e/1FAIpQLSfVYp5BsRdHyBX5BUvXYbcbP1zvw_g3NsY-4bNo7q3_xNp7lQ/viewform",
+    "03": "https://docs.google.com/forms/d/e/1FAIpQLSf_CAd_rYoUJovNsndmT7DCbY6ZcKeLVGB-tWNT4KsIh-pOmA/viewform",
+    "04": "https://docs.google.com/forms/d/e/1FAIpQLScnTUJJNxi6RA7c-w6PcWNYIFBtBIjKMaEowzKg4jB__I3o0A/viewform",
+    "05": "https://docs.google.com/forms/d/e/1FAIpQLSdTVvDC8tkwimmAstxC_QHksJf_N_zEEJyhGQboD8SWmLDmiQ/viewform",
+    "06": "https://docs.google.com/forms/d/e/1FAIpQLSduOEEangnYcVLJBgE3Bcw_fvky9S9FN4U_CRTnGaHjIzyQBw/viewform",
+    "07": "https://docs.google.com/forms/d/e/1FAIpQLSc8W3mxzkcyC1ioLBuaEvQbKDgOpT_eGwX1cSQwS9E_ZwkcFQ/viewform",
+    "08": "https://docs.google.com/forms/d/e/1FAIpQLScDEMdl42OHdU2KFPZybEf1eFDGCMESjeVv3Zt3GBI_rPEZhw/viewform",
+    "09": "https://docs.google.com/forms/d/e/1FAIpQLSeNhUtTq0WtDERUlVy1rZQ0BCdQJS_I7hzuzZZnQPjX16wPIw/viewform",
+    "10": "https://docs.google.com/forms/d/e/1FAIpQLScnVHJAQa1O0trSlF596DlxB9DzsIdzKzqiS1ZKfF2DaUwwig/viewform",
+    "11": "https://docs.google.com/forms/d/e/1FAIpQLSdZAx6zwukNu9E2g02ZflqHZ_aPTU22FNWdMue9P63lrEJrvA/viewform",
+    "12": "https://docs.google.com/forms/d/e/1FAIpQLSffnE_BVhMwuzLB86AuBEpId0C7PsDCBA3tBWfxcGjpnChmGw/viewform",
+    "13": "https://docs.google.com/forms/d/e/1FAIpQLSf4rOimc84vwZtIqZD1Nury_hC2gDK5JUsxyufXVyFI26qDAA/viewform",
+    "14": "https://docs.google.com/forms/d/e/1FAIpQLSfrqtya1_2stL3OcTRZMtjJD257E7iGfHXXi6oJaX3OQOtuOw/viewform",
+    "15": "https://docs.google.com/forms/d/e/1FAIpQLSdbZzbjPct8eJbRkN5G2v_XrLSpZiuttZ2Th9UUVyBbOmLsHw/viewform",
+    "16": "https://docs.google.com/forms/d/e/1FAIpQLScMRUM4JjXbvAlTU9DNT2Gegd1GSNB9GI-rSP0DTVb9iSYLyA/viewform",
+    "17": "https://docs.google.com/forms/d/e/1FAIpQLSdzA5I1rRrFqA2VtXIgq04EQPGL74rGBgIr2gkgipw2ci2KVA/viewform",
+    "18": "https://docs.google.com/forms/d/e/1FAIpQLSeLaeCvoycEPG2Y5mC9N8eqeU_xmzxTAqifwowuh5Fh70Tp9Q/viewform",
+    "19": "https://docs.google.com/forms/d/e/1FAIpQLSetdzvums-rAawDcRqgiyqVhp3oHo4W3T68GP5Hy2ViW_0Rwg/viewform",
+    "20": "https://docs.google.com/forms/d/e/1FAIpQLSduxs-YWQstEIKTQyYL6NN7PHPgg3iDcBpsgmt2amd7SaQgbg/viewform",
+    "21": "https://docs.google.com/forms/d/e/1FAIpQLSey1CHsD3bepc4C0klI6S_j-O-kv2FEkHO27NiaX0610BhgkQ/viewform",
+    "22": "https://docs.google.com/forms/d/e/1FAIpQLSfbVLC5pqUDIaobiHDdfJSsMcka4oY9_vgzr6GstzHOoxEuUQ/viewform",
+    "23": "https://docs.google.com/forms/d/e/1FAIpQLSfWl_4gJ3Td-I69UIFZ-rjEwsxtq_--7epS99D3IB6HT_Cw9A/viewform",
+    "24": "https://docs.google.com/forms/d/e/1FAIpQLSdAsixTgFQ3l_-wLgKE4ttXCRK5BaSUPCfSKwNKuYJQgruoOg/viewform",
+    "25": "https://docs.google.com/forms/d/e/1FAIpQLSdBaI5k0yOxpLuWasyKrM5mH18iy8DAiV0EYsRDlql9ZAECFA/viewform"
+  }
+};
